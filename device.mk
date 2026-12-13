@@ -36,6 +36,9 @@ PRODUCT_PACKAGES += \
 # Init
 $(call soong_config_set,xiaomi_msmnile,variant_lib,//$(LOCAL_PATH):libvariant_xiaomi_vayu)
 
+# LiveDisplay
+$(call soong_config_set_bool,livedisplay_sysfs,enable_se,true)
+
 # NFC configs
 PRODUCT_PACKAGES += \
     libnfc-nci.conf \
